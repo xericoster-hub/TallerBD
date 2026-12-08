@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\jvale\\source\\repos\\TallerBD\\BD\\BD.vbproj": {}
+    "C:\\Users\\alexi\\source\\repos\\TallerBD\\TallerBD\\BD\\BD.vbproj": {}
   },
   "projects": {
-    "C:\\Users\\jvale\\source\\repos\\TallerBD\\BD\\BD.vbproj": {
+    "C:\\Users\\alexi\\source\\repos\\TallerBD\\TallerBD\\BD\\BD.vbproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\jvale\\source\\repos\\TallerBD\\BD\\BD.vbproj",
+        "projectUniqueName": "C:\\Users\\alexi\\source\\repos\\TallerBD\\TallerBD\\BD\\BD.vbproj",
         "projectName": "BD",
-        "projectPath": "C:\\Users\\jvale\\source\\repos\\TallerBD\\BD\\BD.vbproj",
-        "packagesPath": "C:\\Users\\jvale\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\jvale\\source\\repos\\TallerBD\\BD\\obj\\",
+        "projectPath": "C:\\Users\\alexi\\source\\repos\\TallerBD\\TallerBD\\BD\\BD.vbproj",
+        "packagesPath": "C:\\Users\\alexi\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\alexi\\source\\repos\\TallerBD\\TallerBD\\BD\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\jvale\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\alexi\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -47,6 +47,16 @@
         "net10.0-windows": {
           "framework": "net10.0-windows7.0",
           "targetAlias": "net10.0-windows",
+          "dependencies": {
+            "MySqlConnector": {
+              "target": "Package",
+              "version": "[3.0.0, )"
+            },
+            "Npgsql": {
+              "target": "Package",
+              "version": "[11.0.0, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",

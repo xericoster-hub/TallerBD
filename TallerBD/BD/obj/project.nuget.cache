@@ -1,8 +1,14 @@
 {
   "version": 2,
-  "dgSpecHash": "FkEbEZYKWCw=",
+  "dgSpecHash": "BQUualJ9xEw=",
   "success": true,
-  "projectFilePath": "C:\\Users\\jvale\\source\\repos\\TallerBD\\BD\\BD.vbproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\alexi\\source\\repos\\TallerBD\\TallerBD\\BD\\BD.vbproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\alexi\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\11.0.0\\microsoft.extensions.dependencyinjection.abstractions.11.0.0.nupkg.sha512",
+    "C:\\Users\\alexi\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\11.0.0\\microsoft.extensions.logging.abstractions.11.0.0.nupkg.sha512",
+    "C:\\Users\\alexi\\.nuget\\packages\\mysqlconnector\\3.0.0\\mysqlconnector.3.0.0.nupkg.sha512",
+    "C:\\Users\\alexi\\.nuget\\packages\\npgsql\\11.0.0\\npgsql.11.0.0.nupkg.sha512",
+    "C:\\Users\\alexi\\.nuget\\packages\\system.diagnostics.diagnosticsource\\11.0.0\\system.diagnostics.diagnosticsource.11.0.0.nupkg.sha512"
+  ],
   "logs": []
 }
