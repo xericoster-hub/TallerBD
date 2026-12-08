@@ -283,6 +283,11 @@ Public Class RegistrarTicket
             Exit Sub
         End If
 
+        If folioCliente <= 0 OrElse claveArt <= 0 OrElse cantidad <= 0 Then
+            MessageBox.Show("No se permiten números negativos ni ceros en el ticket.")
+            Exit Sub
+        End If
+
         Dim conexion As New Conexion()
 
         Try

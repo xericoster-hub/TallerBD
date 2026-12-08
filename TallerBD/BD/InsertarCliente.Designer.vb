@@ -146,6 +146,7 @@ Partial Class InsertarCliente
         te.ForeColor = SystemColors.InfoText
         te.Location = New Point(338, 295)
         te.Margin = New Padding(3, 2, 3, 2)
+        te.MaxLength = 10
         te.Name = "te"
         te.Size = New Size(209, 30)
         te.TabIndex = 58

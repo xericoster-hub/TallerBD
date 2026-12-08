@@ -17,6 +17,11 @@ Public Class InsertarCliente
             Exit Sub
         End If
 
+        If folio <= 0 Then
+            MessageBox.Show("El folio del cliente debe ser mayor a 0 (no se aceptan negativos).")
+            Exit Sub
+        End If
+
         Dim conexion As New Conexion
 
         Try
@@ -62,4 +67,7 @@ Public Class InsertarCliente
         Hide
     End Sub
 
+    Private Sub te_KeyPress(sender As Object, e As KeyPressEventArgs) Handles te.KeyPress
+        If Not Char.IsDigit(e.KeyChar) AndAlso Not Char.IsControl(e.KeyChar) Then e.Handled = True
+    End Sub
 End Class

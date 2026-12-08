@@ -10,18 +10,24 @@ Public Class InsertarMercancia
 
         End If
 
-
         Dim clave As Integer
-        Dim precio As Integer
+        Dim precio As Decimal
         Dim cantidad As Integer
 
         If Not Integer.TryParse(cpr.Text, clave) OrElse
-           Not Integer.TryParse(pr.Text, precio) OrElse
            Not Integer.TryParse(ca.Text, cantidad) Then
-
-            MessageBox.Show("La clave, el precio y la cantidad deben ser números enteros")
+            MessageBox.Show("La clave y la cantidad deben ser números enteros.")
             Exit Sub
+        End If
 
+        If Not Decimal.TryParse(pr.Text, precio) Then
+            MessageBox.Show("El precio debe ser un número válido (puede llevar decimales).")
+            Exit Sub
+        End If
+
+        If clave <= 0 OrElse precio <= 0 OrElse cantidad < 0 Then
+            MessageBox.Show("No se aceptan números negativos ni cero en clave o precio.")
+            Exit Sub
         End If
 
         Dim conexion As New Conexion()
@@ -67,4 +73,5 @@ Public Class InsertarMercancia
         mercancias.Show()
         Me.Close()
     End Sub
+
 End Class
