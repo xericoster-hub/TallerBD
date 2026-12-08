@@ -21,12 +21,12 @@ Public Class InsertarMercancia
         End If
 
         If Not Decimal.TryParse(pr.Text, precio) Then
-            MessageBox.Show("El precio debe ser un número válido (puede llevar decimales).")
+            MessageBox.Show("El precio debe ser un número válido.")
             Exit Sub
         End If
 
         If clave <= 0 OrElse precio <= 0 OrElse cantidad < 0 Then
-            MessageBox.Show("No se aceptan números negativos ni cero en clave o precio.")
+            MessageBox.Show("No se aceptan números negativos ni cero.")
             Exit Sub
         End If
 
